@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(Notion:notion-find)"
+    ]
+  }
+}

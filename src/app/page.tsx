@@ -103,9 +103,11 @@ export default function Home() {
           {/* If no search, show Hero. If search, show Results. */}
 
           {/* Search/Hero Section */}
-          {!hasSearched && (
-            <SymptomSearchSection onSearch={handleSearch} isLoading={isLoading} />
-          )}
+          <SymptomSearchSection
+            onSearch={handleSearch}
+            isLoading={isLoading}
+            isCompact={hasSearched}
+          />
 
           {/* Results Dashboard */}
           <div ref={resultsRef} className="px-4 md:px-10 pb-20">
